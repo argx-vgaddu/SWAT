@@ -1,0 +1,195 @@
+# R-specific files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+*.Rproj.user
+*.RData
+*.Rhistory
+*.Rapp.history
+
+# R package files
+*.tar.gz
+*.zip
+*.tgz
+*.tar
+*.Rcheck/
+.Rbuildignore
+
+# R environment files
+.Renviron
+.Renviron.local
+.Rprofile
+.Rprofile.local
+
+# R session files
+.Rsession
+.Rsessioninfo
+
+# R temporary files
+*.tmp
+*.temp
+.Rtmp
+.Rtemp
+
+# R package installation
+packrat/
+renv/
+.Rprofile
+
+# R Markdown files
+*.Rmd.cache/
+*.Rmd.orig
+*.Rmd.bak
+
+# SAS-specific files
+*.sas7bdat
+*.sas7bcat
+*.sas7bndx
+*.sas7bitm
+*.sas7bvew
+*.sas7bput
+*.sas7btrn
+*.sas7butl
+*.sas7bdbm
+*.sas7bdcs
+*.sas7bdat
+*.sas7bcat
+*.sas7bndx
+*.sas7bitm
+*.sas7bvew
+*.sas7bput
+*.sas7btrn
+*.sas7butl
+*.sas7bdbm
+*.sas7bdcs
+*.log
+*.lst
+*.out
+*.sas
+*.sas7bdat
+*.sas7bcat
+*.sas7bndx
+*.sas7bitm
+*.sas7bvew
+*.sas7bput
+*.sas7btrn
+*.sas7butl
+*.sas7bdbm
+*.sas7bdcs
+
+# SAS Viya/CAS specific
+cas_tokens.json
+*.cas
+*.caslib
+casuser/
+caslib/
+
+# Environment and configuration files
+.env
+.env.local
+.env.production
+.env.staging
+config.json
+secrets.json
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Log files
+*.log
+logs/
+log/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.atom/
+.brackets.json
+
+# Archive files
+archive/
+archives/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Data files (uncomment if you don't want to track data)
+# *.csv
+# *.xlsx
+# *.xls
+# *.json
+# *.xml
+# *.parquet
+
+# Output files
+output/
+outputs/
+results/
+plots/
+figures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
+
+# Cache directories
+.cache/
+cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if using any Python tools)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
